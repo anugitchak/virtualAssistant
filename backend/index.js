@@ -12,7 +12,7 @@ const app = express();
 // middlewares
 app.use(
   cors({
-    origin: "http://localhost:5173", // frontend
+    origin: "https://virtualassistant-1-28ee.onrender.com", // frontend
     credentials: true,
   })
 );
